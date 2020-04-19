@@ -1,6 +1,6 @@
 ### Using project from github
 1. `git clone https://github.com/makoteo/weeklychores.git`
-1. Open in MPlab
+1. Open in MPLAB
 1. Build
 
 ### Creating as a new project
@@ -23,7 +23,7 @@
 1. 2.7inch e-paper https://www.waveshare.com/2.7inch-e-Paper.htm
 
 ### Connection
-#### Arduino MKR ZERO <-> E-paper 
+_Arduino MKR ZERO connection to E-paper_
 | Arduino MKR ZERO       | E-paper           |
 | ------------- |:-------------:|
 | VCC     | VCC (red) |
@@ -35,7 +35,7 @@
 | 4      | RST (white)      |
 | 5 | BUSY (purple)     |
 
-#### Arduino MKR ZERO <-> J-link JTAG
+_Arduino MKR ZERO connection to J-link_
 | Arduino MKR ZERO       | J-link JTAG           |
 | ------------- |:-------------:|
 | J8 (1)     | VTref (1) |
@@ -45,5 +45,6 @@
 | J8 (5)      | GND (12)     |
 | J8 (6) | Not connected     |
 
+![Connections](https://github.com/makoteo/weeklychores/blob/master/assets/connections.jpeg?raw=true)
 
 
