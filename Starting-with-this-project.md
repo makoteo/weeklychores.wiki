@@ -14,7 +14,7 @@
 
 ### Installing all the necessary software
 1. JTAG J-link software https://www.segger.com/downloads/jlink/JLink_Windows.exe
-1. Compiler http://ww1.microchip.com/downloads/en/DeviceDoc/xc32-v2.40-full-install-windows-installer.exe
+1. Compiler http://ww1.microchip.com/downloads/en/DeviceDoc/xc32-v2.40-full-install-windows-installer.exe (When asked, check: Add Compiled PATH ...)
 1. MPLAB IDE http://ww1.microchip.com/downloads/en/DeviceDoc/MPLABX-v5.35-windows-installer.exe
 
 ### Hardware Used
